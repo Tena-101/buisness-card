@@ -1,0 +1,24 @@
+.kitchen{
+    width:150px;
+    padding: 20px;
+    
+}
+.card{
+    border-bottom: 10px solid cornflowerblue;
+    background-color: midnightblue;
+    padding: 20px;
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+    margin: 0px auto 0px auto;
+    text-align: center;
+    color: lavender;
+    font-family: 'Courier New', Courier, monospace;
+}
+body{
+    margin: 20px;
+    
+}
+img{
+    border-radius: 30px;
+}
